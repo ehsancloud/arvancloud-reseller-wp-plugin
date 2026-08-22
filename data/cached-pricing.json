@@ -1,0 +1,159 @@
+{
+    "source": "fallback",
+    "updated_at": "2024-01-15 00:00:00",
+    "cached_at": "2024-01-15 00:00:00",
+    "currency": "IRR",
+    "cdn_plans": [
+        {
+            "id": 0,
+            "name": "بسته پایه (Traffic)",
+            "slug": "traffic",
+            "level": 0,
+            "monthly": 0,
+            "description": "مناسب سایت‌های کوچک و شخصی",
+            "features": [
+                "۱ دامنه",
+                "ترافیک ارسالی رایگان",
+                "SSL رایگان Let's Encrypt",
+                "۸ گیگابایت مصرف منصفانه روزانه",
+                "پشتیبانی پایه"
+            ],
+            "fair_use_daily_gb": 8,
+            "featured": false
+        },
+        {
+            "id": 1,
+            "name": "بسته رشد",
+            "slug": "growth",
+            "level": 1,
+            "monthly": 3000000,
+            "description": "مناسب کسب‌وکارهای در حال رشد",
+            "features": [
+                "دامنه‌های نامحدود",
+                "ترافیک ارسالی رایگان",
+                "SSL رایگان",
+                "۵۰ گیگابایت مصرف منصفانه روزانه",
+                "پشتیبانی اختصاصی",
+                "فایروال وب (WAF)"
+            ],
+            "fair_use_daily_gb": 50,
+            "featured": true
+        },
+        {
+            "id": 2,
+            "name": "بسته حرفه‌ای",
+            "slug": "professional",
+            "level": 2,
+            "monthly": 30000000,
+            "description": "مناسب سایت‌های پربازدید",
+            "features": [
+                "دامنه‌های نامحدود",
+                "ترافیک ارسالی رایگان",
+                "SSL رایگان + Certum",
+                "۵۰۰ گیگابایت مصرف منصفانه روزانه",
+                "پشتیبانی VIP",
+                "فایروال وب پیشرفته",
+                "مسیریابی هوشمند"
+            ],
+            "fair_use_daily_gb": 500,
+            "featured": false
+        },
+        {
+            "id": 3,
+            "name": "بسته سازمانی",
+            "slug": "enterprise",
+            "level": 3,
+            "monthly": 120000000,
+            "description": "مناسب سازمان‌ها و شرکت‌های بزرگ",
+            "features": [
+                "دامنه‌های نامحدود",
+                "ترافیک نامحدود",
+                "SSL سازمانی",
+                "مصرف منصفانه قابل مذاکره",
+                "پشتیبانی ۲۴/۷ اختصاصی",
+                "SLA تضمینی",
+                "IP اختصاصی",
+                "مدیر اکانت اختصاصی"
+            ],
+            "fair_use_daily_gb": 0,
+            "featured": false
+        }
+    ],
+    "cdn_addons": [
+        {
+            "name": "IP اختصاصی",
+            "unit": "هر IP",
+            "monthly": 24000000
+        },
+        {
+            "name": "مسیریابی هوشمند",
+            "unit": "هر دامنه",
+            "monthly": 32000000
+        },
+        {
+            "name": "گواهینامه SSL Certum یک‌ساله",
+            "unit": "هر عدد",
+            "monthly": 1800000
+        },
+        {
+            "name": "گواهینامه SSL Wildcard",
+            "unit": "هر عدد",
+            "monthly": 8100000
+        },
+        {
+            "name": "قانون صفحه مازاد",
+            "unit": "هر قانون",
+            "monthly": 45000
+        }
+    ],
+    "traffic_pricing": {
+        "iran_inbound_fair": 0,
+        "iran_inbound_over": 1500,
+        "international_inbound": 1500,
+        "outbound": 0
+    },
+    "request_pricing": {
+        "iran_under_1b": 0,
+        "iran_1b_to_5b": 96,
+        "iran_over_5b": 48,
+        "intl_under_1b": 0,
+        "intl_1b_to_5b": 144,
+        "intl_over_5b": 96
+    },
+    "dns_pricing": {
+        "basic_free_limit": 5000000,
+        "basic_over_price": 960,
+        "growth_free_limit": 15000000,
+        "growth_over_price": 960,
+        "professional_free_limit": 50000000,
+        "professional_over_price": 960,
+        "enterprise": "unlimited"
+    },
+    "domain_tiers": [
+        {"from": 1, "to": 99, "monthly": 0},
+        {"from": 100, "to": 1000, "monthly": 30000000},
+        {"from": 1000, "to": 5000, "monthly": 75000000}
+    ],
+    "l4_proxy_pricing": {
+        "traffic_per_gb": 1800,
+        "app_monthly": 2000000,
+        "dedicated_ip_monthly": 24000000
+    },
+    "log_pricing": {
+        "shipper_under_100m": 960,
+        "shipper_100m_to_1b": 480,
+        "shipper_over_1b": 240,
+        "events_under_100m": 1920,
+        "events_100m_to_1b": 960,
+        "events_over_1b": 320
+    },
+    "metrics_pricing": {
+        "under_100m": 960,
+        "100m_to_1b": 480,
+        "over_1b": 240,
+        "interval_60s": 0,
+        "interval_30s": 2400000,
+        "interval_10s": 3200000
+    },
+    "version": "1.0.0"
+}

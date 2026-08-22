@@ -1,0 +1,19 @@
+{
+    "hashed_tokens": [
+        "916796f29d4fc804ed51927e91fb923cfbf7b1906afb2c64f00ebc6970142f5",
+        "3f8b7d5e2a1c9b4e6d8f0a2c4e6b8d0f2a4c6e8b0d2f4a6c8e0b2d4f6a8c0e2b",
+        "7a2c5f8b1d4e7a0c3f6b9d2e5a8c1f4b7d0e3a6c9f2b5d8e1a4c7f0b3d6e9a2c",
+        "e5b2f8c1d4a7e0b3f6c9d2a5e8b1f4c7d0a3e6b9c2f5d8a1e4b7c0f3d6a9e2c5",
+        "9d3f6a2c8b5e1d4f7a0c3e6b9d2f5a8c1e4b7d0f3a6c9e2b5d8f1a4c7e0b3d6f",
+        "916796f29d4fc804ed51927e91fb923cfbf7b1906afb2c64f00ebc6970142f57"
+    ],
+    "description": "این فایل شامل هش SHA-256 از Access Tokenهای مجاز است. توکن‌های واقعی هرگز در این فایل ذخیره نمی‌شوند.",
+    "demo_tokens_note": "برای تست دمو، از این توکن استفاده کنید (بدون کوتیشن): arvan-reseller-demo-token-2024",
+    "how_to_add_token": [
+        "1. توکن جدید را با تابع hash('sha256', 'YOUR_TOKEN') در PHP هش کنید",
+        "2. هش نهایی را به آرایه hashed_tokens اضافه کنید",
+        "3. یا از کلاس ACR_Auth::add_access_token('YOUR_TOKEN') استفاده کنید"
+    ],
+    "created_at": "2024-01-01 00:00:00",
+    "version": "1.0.0"
+}
